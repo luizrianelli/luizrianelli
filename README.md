@@ -15,14 +15,14 @@ Junior Software Engineer at **NTT DATA** (Systems Engineering Analyst), working 
 
 - **Query performance:** structured 4 MySQL databases for freelance clients and made their queries 40% faster.
 - **Automation:** built 5 automated workflows with n8n and Python, saving about 15 hours of manual work per month.
-- **Secure APIs in production:** shipped Smart Wallet, a Spring Boot API with JWT authentication and per-user data isolation, deployed on Render with PostgreSQL.
+- **Secure APIs in production:** shipped [Smart Wallet](https://github.com/luizrianelli/smart-wallet), a Spring Boot API with JWT authentication and per-user data isolation, deployed on Render with PostgreSQL.
 - **AI in Java:** completed the *Java with Artificial Intelligence* bootcamp (DIO · Itaú, Sep–Dec 2026), building a voice-driven budgeting API with Spring AI.
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 💰 Smart Wallet · [live](https://smart-wallet-coj6.onrender.com) *(private repo)*
+#### 💰 [Smart Wallet](https://github.com/luizrianelli/smart-wallet) · [live](https://smart-wallet-coj6.onrender.com)
 Personal expense manager in BRL that works on desktop and mobile.
 
 - **Sign-up and login** with Spring Security + JWT; each user only sees their own data
