@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="300" viewBox="0 0 408 300" role="img" aria-label="Voice Budget: Spring AI · voice commands">
+<defs>
+<clipPath id="folder"><path d="M12 120a22 22 0 0 1 22-22h118c13 0 19 4 26 12l5 6c6 7 12 10 23 10h168a22 22 0 0 1 22 22v128a22 22 0 0 1-22 22H34a22 22 0 0 1-22-22Z"/></clipPath>
+<clipPath id="back"><rect x="12" y="20" width="384" height="270" rx="22"/></clipPath>
+<radialGradient id="glow1" cx=".2" cy=".15" r=".8"><stop offset="0" stop-color="#6d4fd8"/><stop offset="1" stop-color="#6d4fd8" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".9" cy=".1" r=".7"><stop offset="0" stop-color="#1d2b6b"/><stop offset="1" stop-color="#1d2b6b" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161a24" stop-opacity=".72"/><stop offset="1" stop-color="#0c0f16" stop-opacity=".95"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></linearGradient>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".35"/></filter>
+<style>.lift{animation:lift 1s cubic-bezier(.2,.7,.2,1) both}@keyframes lift{from{transform:translateY(30px)}to{transform:none}}
+.cur{animation:cur 1.1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+</defs>
+<g clip-path="url(#back)">
+<rect x="0" y="0" width="408" height="300" fill="#0b0e14"/>
+<rect x="0" y="0" width="408" height="300" fill="url(#glow1)"/>
+<rect x="0" y="0" width="408" height="300" fill="url(#glow2)"/>
+</g>
+<g class="lift" filter="url(#shadow)">
+<rect x="70" y="34" width="268" height="88" rx="10" fill="#f6f7fb" transform="rotate(2 204 78)"/>
+<g transform="rotate(2 204 78)" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<text x="86" y="60" font-size="13" font-weight="700" fill="#1b2230" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">AssistenteController.java</text>
+<text x="86" y="82" font-size="10.5" fill="#127a5f">resposta = chat.prompt()<tspan class="cur" fill="#1b2230">▍</tspan></text>
+<rect x="86" y="94" width="120" height="5" rx="2.5" fill="#d5dae3"/><rect x="214" y="94" width="60" height="5" rx="2.5" fill="#d5dae3"/>
+</g>
+</g>
+<g clip-path="url(#folder)">
+<rect x="0" y="0" width="408" height="300" fill="url(#glass)"/>
+</g>
+<path d="M12 120a22 22 0 0 1 22-22h118c13 0 19 4 26 12l5 6c6 7 12 10 23 10h168a22 22 0 0 1 22 22v128a22 22 0 0 1-22 22H34a22 22 0 0 1-22-22Z" fill="none" stroke="url(#edge)" stroke-width="1.2"/>
+<rect x="34" y="122" width="48" height="48" rx="13" fill="#ffffff14" stroke="#ffffff40"/>
+<g transform="translate(58 146)" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="-6" y="-15" width="12" height="20" rx="6"/><path d="M-11 0a11 11 0 0 0 22 0M0 11v5M-6 16h12"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="96" y="144" font-size="22" font-weight="700" fill="#fff">Voice Budget</text>
+<text x="96" y="165" font-size="13.5" fill="#aeb6c4">Spring AI · voice commands</text>
+<text x="34" y="214" font-size="15" fill="#d6dbe4">Records income and expenses from</text>
+<text x="34" y="235" font-size="15" fill="#d6dbe4">Portuguese text or audio with Whisper.</text>
+<text x="34" y="262" font-size="12" fill="#8f98a8">Java 21 · Spring AI · OpenAI · H2</text>
+<text x="34" y="280" font-size="12" font-weight="600" fill="#a993ff">DIO · Itaú bootcamp</text>
+</g>
+<rect x="344" y="250" width="32" height="32" rx="9" fill="#ffffff12" stroke="#ffffff3a"/>
+<path d="M355 271l11-11M357 260h9v9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
